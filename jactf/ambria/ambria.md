@@ -1,15 +1,13 @@
-# GENERAL
+# General
 
 - Inspirations: TBD
 
-# DEMOS
+# To Do
+
+## Function/Gameplay
 
 -
 
-# FUNCTION/GAMEPLAY
-
--
-
-# AESTHETIC
+## Aesthetic
 
 -
