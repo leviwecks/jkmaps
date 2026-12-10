@@ -1,6 +1,6 @@
 # General
 
-- Inspirations: jk2's ctf_ruins
+- Inspirations: original Ambria, jk2's ctf_ruins
 
 # To Do
 
