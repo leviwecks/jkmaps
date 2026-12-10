@@ -1,6 +1,6 @@
 # General
 
-- Inspirations: TBD
+- Inspirations: jk2's ctf_ruins
 
 # To Do
 
