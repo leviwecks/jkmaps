@@ -1,5 +1,5 @@
 {
-map			"mp/ctf_ambria"
+map			"ctf_ambria"
 longname		"Ambria Training Grounds"
 type			"ctf"
 }
