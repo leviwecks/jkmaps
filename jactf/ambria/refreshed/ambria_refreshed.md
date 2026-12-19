@@ -9,9 +9,7 @@
 
 ## Function/Gameplay
 
-- Second pathway in/out of base between thermals and conc area? that could also help satisfy the vacancy that is felt there
-- Eliminate one of the health packs above tunnel
-- What about det packs? Consider placement of rockets/detpacks/golan
+-
 
 ## Aesthetic
 
