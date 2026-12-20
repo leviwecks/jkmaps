@@ -1,3 +1,6 @@
+Note from the Cyd (the designer):
+I created this map as a refreshed version of my first CTF map (ctf_ambria), hoping to update it with nicer aesthetic feel and actually viable gameplay. The refreshed variant will need to be tested by the community for gameplay viability.
+
 # General
 
 - Layout inspirations: original Ambria (most of the general layout), jk2's ctf_ruins (right tunnel), Krildor (upper thermal circlerun), Kothis (tunnel route spawns)
