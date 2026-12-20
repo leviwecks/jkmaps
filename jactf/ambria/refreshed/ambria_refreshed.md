@@ -13,15 +13,17 @@
 
 ## Aesthetic
 
-- Make big walls less boring
+- Fix missing mini light above bouncepad near perim statue (red)
+- Add braziers + light below between window & bouncepad near perim statue (both sides)
+- Move perimeter light down (near entrance to tunnel) to match the other light (next to tunnel) height (both sides)
+- Remove mid green orbs?
+- Change fog
 - Something hanging from ceiling to make things not just open to the air (maybe duel8?)
 - Copy dantooine pillars for skybox border?
 - Copy wall inlet from homon
 - Copy spikes on the top of kharzet walls
 - Make the pits and cliffs at mid/in base slightly more exciting (see ffa5 and ffa_bonus4)
 - Get the cool dust effects from ffa_bonus2
-- Lighting
-- Steal Grab's beautiful wavy hevil flags?
 
 # Possible changes
 
