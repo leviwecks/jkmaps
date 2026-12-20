@@ -1,4 +1,5 @@
 # jkmaps
+
 My ("Panic" or "Cydonis") maps for the Jedi Knight games.
 
 ## Comments on playability in 4v4 CTFPUG (warning: opinion)
@@ -14,6 +15,7 @@ This is purely based on layout, weapon placements, spawns, routes, etc. Some of 
 
 **Likely enjoyable/playable (little or no actual gameplay tests done):**
 
+- ctf_ambria_refreshed_test1 (needs aesthetic TLC and testing, see the markdown file associated with the refresh)
 - mp/ctf_molavar_pub - this one is unique because it was played MANY times on ja+ and actually quite fun, but I'm not sure it was ever pugged
 - mp/ctf_nsgf
 - mp/ctf_quanton
